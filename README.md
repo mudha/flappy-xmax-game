@@ -112,3 +112,5 @@ Semua logika game (fisika, tabrakan, skor, UI) dijalankan langsung di browser pe
 Source code ini disediakan sebagaimana ada tanpa jaminan. Anda bebas menggunakan, memodifikasi, dan mendistribusikannya untuk keperluan pribadi atau komersial.
 
 Selamat bermain! 🎉
+
+<!-- Auto-trigger deploy: 1778710841 -->
