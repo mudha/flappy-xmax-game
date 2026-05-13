@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <meta name="description" content="Game Flappy Bird sederhana — lompati rintangan, kumpulkan skor setinggi mungkin!" />
+  <meta name="theme-color" content="#2c3e50" />
+  <title>Flappy XMAX — Game Lompat Rintangan</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐤</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== START SCREEN ===== -->
+  <div id="screen-start" class="screen active">
+    <div class="logo-wrap">
+      <div class="logo-title">FLAPPY XMAX</div>
+      <div class="logo-sub">Lompati rintangan &bull; Kumpulkan skor setinggi mungkin</div>
+    </div>
+    <button id="btn-start" class="btn-primary" aria-label="Mulai permainan">
+      MULAI
+    </button>
+    <div class="hint">Tekan <kbd>SPACE</kbd> / <kbd>&#8593;</kbd> atau tap untuk terbang</div>
+    <div class="credit">tanpa backend &bull; semua state di memori</div>
+  </div>
+
+  <!-- ===== GAMEPLAY SCREEN ===== -->
+  <div id="screen-game" class="screen" aria-live="polite">
+    <div id="hud">
+      <span id="score-display" aria-label="Skor">0</span>
+    </div>
+    <canvas id="game-canvas" aria-label="Area permainan"></canvas>
+  </div>
+
+  <!-- ===== GAME OVER SCREEN ===== -->
+  <div id="screen-over" class="screen">
+    <div class="over-title">GAME OVER</div>
+    <div class="over-score-label">SKOR KAMU</div>
+    <div id="final-score" aria-label="Skor akhir">0</div>
+    <div id="best-score-label" aria-label="Skor terbaik">TERBAIK: 0</div>
+    <button id="btn-restart" class="btn-primary" aria-label="Main lagi">MAIN LAGI</button>
+    <button id="btn-mute" class="btn-icon" aria-label="Nyalakan atau matikan suara">
+      <svg id="icon-sound-on" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0014 7.97v8.05c1.36-.43 2.5-1.74 2.5-3.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+      </svg>
+      <svg id="icon-sound-off" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:none">
+        <path d="M16.5 12A4.5 4.5 0 0014 7.97v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a8.94 8.94 0 003.5-1.18L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
