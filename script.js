@@ -325,10 +325,11 @@ function jump() {
 
 function startGame() {
   if (gameRunning) return;
+  // Penting: tampilkan screen game dulu agar ukuran canvas sudah benar.
+  showScreen("game");
   resizeCanvas();
   resetGame();
   gameRunning = true;
-  showScreen("game");
   loop();
 }
 
